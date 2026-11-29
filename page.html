@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; font-family: Georgia, 'Times New Roman', serif; background: #f7f3ea; color: #141414; overflow: hidden; }
+  .page { width: 1024px; height: 1024px; padding: 26px 34px 22px; }
+  .topline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 15px; letter-spacing: 2.5px; text-transform: uppercase; color: #7a6a4f; border-bottom: 2px solid #141414; padding-bottom: 8px; }
+  .masthead { text-align: center; padding: 10px 0 8px; border-bottom: 5px double #141414; }
+  .masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 16px; letter-spacing: 6px; text-transform: uppercase; color: #a31621; font-weight: bold; }
+  .masthead h1 { font-size: 56px; line-height: 1.02; letter-spacing: 1px; margin: 4px 0; }
+  .masthead .date { font-family: Arial, Helvetica, sans-serif; font-size: 21px; letter-spacing: 3px; text-transform: uppercase; }
+  .lead { display: flex; gap: 22px; margin-top: 16px; }
+  .lead img { width: 600px; height: 292px; object-fit: cover; display: block; border: 1px solid #141414; }
+  .lead-text { flex: 1; }
+  .tag { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #fff; background: #a31621; display: inline-block; padding: 4px 8px; margin-bottom: 8px; }
+  .tag.blue { background: #1d4e89; }
+  .lead-text h2 { font-size: 36px; line-height: 1.05; }
+  .lead-text p { font-size: 18px; line-height: 1.35; margin-top: 10px; color: #333; }
+  .rule { border-top: 2px solid #141414; margin: 12px 0 10px; }
+  .row2 { display: flex; gap: 22px; }
+  .story { flex: 1; }
+  .story h3 { font-size: 23px; line-height: 1.12; margin: 6px 0; }
+  .story p { font-family: Arial, Helvetica, sans-serif; font-size: 16.5px; line-height: 1.4; color: #333; }
+  .row3 { display: flex; gap: 22px; margin-top: 12px; border-top: 2px solid #141414; padding-top: 12px; }
+  .story3 { flex: 1; }
+  .story3 h4 { font-size: 19px; line-height: 1.15; margin: 5px 0; }
+  .story3 p { font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.4; color: #333; }
+  .footer { margin-top: 12px; border-top: 5px double #141414; padding-top: 10px; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.45; }
+  .footer b { color: #a31621; }
+  .credit { margin-top: 5px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #777; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline"><span>The world in one picture</span><span>28 November 2026</span><span>One day &middot; One page</span></div>
+  <div class="masthead">
+    <div class="kicker">The day&rsquo;s world news</div>
+    <h1>SATURDAY 28 NOVEMBER 2026</h1>
+    <div class="date">Spain&rsquo;s last rallies &middot; A school bombed &middot; A wedding struck &middot; Taiwan votes</div>
+  </div>
+
+  <div class="lead">
+    <img src="hero.jpg" alt="Campaign rally in a Spanish city square at dusk">
+    <div class="lead-text">
+      <span class="tag">Lead &middot; Europe</span>
+      <h2>Spain&rsquo;s campaign ends before Sunday&rsquo;s vote</h2>
+      <p>Prime Minister Pedro S&aacute;nchez and his rivals held their final rallies as Spain&rsquo;s snap-election campaign closed, with the country voting on Sunday.</p>
+      <p>Polls put the conservative People&rsquo;s Party ahead &mdash; and a coalition needing the far-right Vox could bring the far right to power in Spain for the first time since Franco.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="row2">
+    <div class="story">
+      <span class="tag blue">Asia</span>
+      <h3>Blast beside a school in Afghanistan kills 10</h3>
+      <p>An explosion near a primary and middle school in Asadabad, Kunar province, killed at least ten people and wounded 110, most of them children, officials said.</p>
+    </div>
+    <div class="story">
+      <span class="tag blue">Asia</span>
+      <h3>Wedding hit by airstrike in Myanmar kills dozens</h3>
+      <p>Military airstrikes hit a wedding venue and a market in Myanmar, killing dozens &mdash; including 21 people, five of them children, at the wedding in Moe Bye, Shan state.</p>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="story3">
+      <span class="tag">Asia</span>
+      <h4>Taiwan votes under Chinese pressure</h4>
+      <p>Taiwan held local elections as China flew warplanes nearby; the opposition kept the Taipei mayoralty and the ruling DPP won 10 of 22 races, its best in a decade.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">Africa</span>
+      <h4>Kenyan pastor guilty of 123 more deaths</h4>
+      <p>Pastor Paul Mackenzie was found guilty of 123 additional deaths in the Kenyan cult case, adding to his earlier convictions.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">Middle East</span>
+      <h4>Tanker hits mine in Strait of Hormuz</h4>
+      <p>A tanker struck a mine in the Strait of Hormuz, Iran&rsquo;s navy said, as Iran claimed its air defences downed a US spy drone over the strait.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>Also today:</b> UK benefits hit by a DWP cyber incident &middot; Eight killed in a Peruvian helicopter crash &middot; Netanyahu offers Eisenkot the first turn as PM &middot; Markets rebound: Nasdaq up 2.3%, gold up 3.8% &middot; Zelensky criticises Trump&rsquo;s &lsquo;friendship&rsquo; with Putin
+  </div>
+</div>
+</body>
+</html>
