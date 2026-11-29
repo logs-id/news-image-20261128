@@ -1,7 +1,8 @@
 # News Image — 28 November 2026
 
-[![Make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261128)
-[![Bounty](https://img.shields.io/badge/bounty-%24100-brightgreen)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/logs-id/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/logs-id/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 Entry for the [make.fun bounty "Sum up 28 November's world news in one image"](https://make.fun/bounty/news-image-20261128) — a 1024×1024 front page summing up Saturday 28 November 2026: Spain's snap-election campaign closing (lead), the school blast in Afghanistan, the wedding airstrike in Myanmar, Taiwan's local elections, the Kenyan pastor's convictions, and the tanker mine in the Strait of Hormuz.
 
